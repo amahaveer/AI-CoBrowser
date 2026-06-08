@@ -1,4 +1,5 @@
 import { COOKIE_NAME } from "@shared/const";
+import { cobrowseRouter } from "./routers/cobrowse";
 import { getSessionCookieOptions } from "./_core/cookies";
 import { systemRouter } from "./_core/systemRouter";
 import { publicProcedure, router } from "./_core/trpc";
@@ -16,6 +17,8 @@ export const appRouter = router({
       } as const;
     }),
   }),
+
+  cobrowse: cobrowseRouter,
 
   // TODO: add feature routers here, e.g.
   // todo: router({
